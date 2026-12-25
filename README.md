@@ -120,16 +120,13 @@ I've been a full-time web developer at **Me Tech** since June 2022, working most
 - Release my own products, including Zaku, Linkr, and CoC Analyst
 - Build web apps, AI automation, and stock analysis tools
 
-<details>
-<summary><b>🎓 Education and training</b></summary>
-<br/>
+## 🎓 Education and certifications
 
 - **STMIK Bandung**: Bachelor of Informatics Engineering, 2021 – Present
+- **Programmer Zaman Now**: [Software Architecture Patterns](https://www.programmerzamannow.com/certificates/PZN-course-software-architecture-patterns-21531-1797816109), December 2026
 - **Ruangguru Camp**: Backend Engineering with AI Integration, 2025
 - **BuildWithAngga**: Database & Laravel Development, 2025
 - **Dicoding**: Basic Web Programming, 2024
-
-</details>
 
 ## 📈 GitHub activity
 
