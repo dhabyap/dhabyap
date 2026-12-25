@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF3300&height=210&section=header&text=Dhaby%20Anggika%20Putra&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%7C%20Bandung,%20Indonesia&descSize=17&descAlignY=57" alt="Dhaby Anggika Putra, Full-Stack Web Developer in Bandung, Indonesia" width="100%" />
+<img src="assets/banner.png" alt="Dhaby Anggika Putra: web apps businesses use every day. Laravel, Vue.js, REST APIs, and AI automation." width="100%" />
 
-<a href="https://abysoft.my.id"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF3300&center=true&vCenter=true&width=640&lines=I+build+web+apps+businesses+use+every+day;Laravel+backends%2C+from+design+to+deployment;AI+chat%2C+Telegram+bots%2C+and+automation;Animated+videos+made+with+code" alt="I build web apps businesses use every day" /></a>
+<a href="https://abysoft.my.id"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF3300&center=true&vCenter=true&width=640&lines=Full-Stack+Web+Developer+in+Bandung;Laravel+backends%2C+from+design+to+deployment;AI+chat%2C+Telegram+bots%2C+and+automation;Animated+videos+made+with+code" alt="Full-Stack Web Developer in Bandung" /></a>
 
 <a href="https://abysoft.my.id"><img src="https://img.shields.io/badge/Portfolio-abysoft.my.id-FF3300?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/dhaby-anggika-putra-74371b225/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1A1A1A?style=for-the-badge" alt="LinkedIn" /></a>
@@ -11,15 +11,17 @@
 
 </div>
 
-## 👋 Hi, I'm Dhaby
+## 👋 About
 
-I've been a full-time web developer at **Me Tech** since June 2022, working mostly on Laravel and CodeIgniter backends. Outside of work, I ship my own products and take on freelance projects, especially for businesses that need a solid system without an in-house IT team.
+Full-stack web developer building web apps that businesses use every day. Full-time at **Me Tech** since June 2022, working mostly on Laravel and CodeIgniter backends: REST APIs, payment integrations, MySQL optimization, and VPS deployment.
+
+Also the developer behind several independent products, and available for freelance projects, especially for businesses that need a solid system without an in-house IT team.
 
 | **4+ years** | **6+ apps** | **100K+ users** |
 |:---:|:---:|:---:|
 | full-time web development | built and maintained in production | served by those apps |
 
-**What I'm working on now**
+**Current work**
 
 - 🍹 **[Menu Digital](https://menu.abysoft.my.id)**: now serves multiple stores, each with its own page, theme, and dashboard
 - 🧠 **[Cari Tau](https://caritau-web.caritau-web.workers.dev/)**: an interactive site that answers small, curious questions
@@ -92,7 +94,7 @@ I've been a full-time web developer at **Me Tech** since June 2022, working most
 
 <div align="center">
 
-**[See all projects on my portfolio →](https://abysoft.my.id/project)**
+**[See all projects on the portfolio site →](https://abysoft.my.id/project)**
 
 </div>
 
@@ -117,7 +119,7 @@ I've been a full-time web developer at **Me Tech** since June 2022, working most
 
 **Freelance and independent projects** · 2024 – Present
 
-- Release my own products, including Zaku, Linkr, and CoC Analyst
+- Release independent products, including Zaku, Linkr, and CoC Analyst
 - Build web apps, AI automation, and stock analysis tools
 
 ## 🎓 Education and certifications
@@ -141,7 +143,7 @@ I've been a full-time web developer at **Me Tech** since June 2022, working most
 
 ## 🤝 Have something to build?
 
-Tell me about your business and the problem you want to solve. The first consultation is free.
+Share the business and the problem to solve. The first consultation is free.
 
 <a href="https://wa.me/6289656380397"><img src="https://img.shields.io/badge/Chat_on_WhatsApp-FF3300?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp" /></a>
 <a href="mailto:dhabyap@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
