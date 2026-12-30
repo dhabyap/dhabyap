@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Dhaby Anggika Putra: web apps businesses use every day. Laravel, Vue.js, REST APIs, and AI automation." width="100%" />
 
-<a href="https://abysoft.my.id"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF3300&center=true&vCenter=true&width=640&lines=Full-Stack+Web+Developer+in+Bandung;Laravel+backends%2C+from+design+to+deployment;AI+chat%2C+Telegram+bots%2C+and+automation;Animated+videos+made+with+code" alt="Full-Stack Web Developer in Bandung" /></a>
+<a href="https://abysoft.my.id"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FF3300&center=true&vCenter=true&width=640&lines=Full-Stack+%26+Backend+Developer+in+Bandung;Laravel+APIs%2C+payments+%26+MySQL+optimization;AI+chat%2C+Telegram+bots+%26+cron+automation;3D+web+%26+animated+videos+made+with+code" alt="Full-Stack and Backend Developer in Bandung" /></a>
 
 <a href="https://abysoft.my.id"><img src="https://img.shields.io/badge/Portfolio-abysoft.my.id-FF3300?style=for-the-badge&logo=laravel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/dhaby-anggika-putra-74371b225/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1A1A1A?style=for-the-badge" alt="LinkedIn" /></a>
@@ -13,18 +13,19 @@
 
 ## 👋 About
 
-Full-stack web developer building web apps that businesses use every day. Full-time at **Me Tech** since June 2022, working mostly on Laravel and CodeIgniter backends: REST APIs, payment integrations, MySQL optimization, and VPS deployment.
+Full-stack & backend developer building web apps that businesses use every day. Full-time at **Me Tech** since June 2022, specializing in **Laravel & CodeIgniter backends**, idempotent payment integrations (**Midtrans, Doku, QRIS**), **MySQL performance tuning**, and automated **CI/CD VPS deployment**.
 
-Also the developer behind several independent products, and available for freelance projects, especially for businesses that need a solid system without an in-house IT team.
+Also the developer behind several independent products—from AI finance trackers to programmatic video pipelines—and open to remote/hybrid opportunities as well as freelance projects.
 
-| **4+ years** | **6+ apps** | **100K+ users** |
-|:---:|:---:|:---:|
-| full-time web development | built and maintained in production | served by those apps |
+| **4+ years** | **6+ apps** | **100K+ users** | **>80% fewer** |
+|:---:|:---:|:---:|:---:|
+| full-time production dev | built & maintained live | served by those apps | queries on heavy reports |
 
 **Current work**
 
-- 🍹 **[Menu Digital](https://menu.abysoft.my.id)**: now serves multiple stores, each with its own page, theme, and dashboard
-- 🧠 **[Cari Tau](https://caritau-web.caritau-web.workers.dev/)**: an interactive site that answers small, curious questions
+- 🍹 **[Menu Digital](https://menu.abysoft.my.id)**: multi-store ordering platform, each with its own page, theme, and dashboard
+- 🧠 **[Cari Tau](https://caritau-web.caritau-web.workers.dev/)**: interactive curiosity site on Cloudflare Workers & D1
+- 🧊 **[CURIO // DHABY](https://github.com/dhabyap/curio-dhaby)**: Neo-Brutalist 3D Three.js, parallax & motion lab
 - 🎬 **Video as code**: animated shorts built with Remotion, React, and Three.js
 
 ## 🚀 Live products
@@ -34,15 +35,15 @@ Also the developer behind several independent products, and available for freela
     <td width="50%" valign="top">
       <a href="https://zaku.abysoft.my.id"><img src="assets/zaku.webp" alt="Zaku landing page" /></a>
       <h3>💸 Zaku</h3>
-      <p>A personal finance tracker you use like a chat. Type "makan siang 35rb" and it picks out the amount and category. A local parser reads the message first, and AI steps in when that isn't enough.</p>
-      <p><code>Laravel</code> <code>Alpine.js</code> <code>MySQL</code> <code>JWT</code> <code>Groq</code> <code>Gemini</code></p>
+      <p>A personal finance tracker you use like a chat. Type "makan siang 35rb" and it picks out the amount and category. Service Layer architecture, atomic integer-cent wallets, recurring schedules, budget alerts, and Scribe API docs.</p>
+      <p><code>Laravel 10</code> <code>Alpine.js</code> <code>MySQL</code> <code>JWT</code> <code>Groq</code> <code>Gemini</code></p>
       <p><a href="https://zaku.abysoft.my.id"><b>Live</b></a> · <a href="https://github.com/dhabyap/zaku-back-end">API</a> · <a href="https://github.com/dhabyap/zaku-front-end">Frontend</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://menu.abysoft.my.id"><img src="assets/menu-digital.webp" alt="Menu Digital landing page" /></a>
       <h3>🍹 Menu Digital</h3>
-      <p>Online menus for food and drink stores. Customers customize their order and send it, complete, to the store's WhatsApp. Owners manage the menu, opening hours, delivery fees, and orders.</p>
-      <p><code>Laravel</code> <code>Blade</code> <code>MySQL</code> <code>WhatsApp</code></p>
+      <p>Online menus for food and drink stores. Customers customize their order and send it, complete, to the store's WhatsApp. Owners manage the menu, opening hours, delivery fees, and multi-store settings.</p>
+      <p><code>Laravel 10</code> <code>Blade</code> <code>MySQL</code> <code>WhatsApp</code></p>
       <p><a href="https://menu.abysoft.my.id"><b>Live</b></a> · <a href="https://github.com/dhabyap/menu-order">Code</a></p>
     </td>
   </tr>
@@ -84,13 +85,16 @@ Also the developer behind several independent products, and available for freela
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**Saham AI**](https://github.com/dhabyap/saham-ai) | Analyzes Indonesian stocks, with a web dashboard and Telegram bot | Python, FastAPI, LLMs |
-| [**Radar Klien**](https://github.com/dhabyap/google-maps-leads) | Finds businesses on Google Maps that don't have a website yet | Laravel, Python, Playwright |
+| [**FinShot Remittance API**](https://github.com/dhabyap/finshot) | Idempotent remittance transfer API with SHA-256 request hashing, integer FX math, daily limit reservation & replay-safe callbacks (**17/17 tests**) | Laravel 13, PHP 8.4, PHPUnit |
+| [**CURIO // DHABY**](https://github.com/dhabyap/curio-dhaby) | Neo-Brutalist 3D Three.js, parallax & motion lab | TypeScript, Three.js |
+| [**Saham AI**](https://github.com/dhabyap/saham-ai) | Analyzes Indonesian stocks with RSI/MACD/MA, rule-based fallback, multi-LLM evaluation & Telegram bot | Python, FastAPI, LLMs |
+| [**AlphaTracker**](https://github.com/dhabyap/AlphaTracker) | Real-time crypto token tracking dashboard with screenshot-to-token parsing | Python, FastAPI, Birdeye API |
+| [**Radar Klien**](https://github.com/dhabyap/google-maps-leads) | Finds businesses on Google Maps without a website, with ingestion API & one-click WA outreach | Laravel, Python, Playwright |
 | [**UMKM Lead Manager**](https://github.com/dhabyap/umkm-lead-manager) | Tracks small-business leads from first contact to deal ([dashboard](https://github.com/dhabyap/umkm-lead-manager-frontend)) | NestJS, TypeORM, Vue 3 |
 | [**Stellar Pay**](https://github.com/dhabyap/stellar-payment-dapp) | Sends XLM on testnet and tracks payments with a smart contract | Next.js, Soroban, Rust |
-| [**Ngontennih**](https://github.com/dhabyap/ngontennih-remotion) | Renders vertical animated shorts from code | Remotion, React, Three.js |
-| [**Gadget Warrior**](https://github.com/dhabyap/gadget-remotion) | Produces gadget videos, thumbnails, and subtitles from templates | Remotion, TypeScript |
-| [**Laravel Base Template**](https://github.com/dhabyap/laravel-base-template) | Starts a REST API with auth, roles, rate limits, and tests in place | Laravel, Sanctum |
+| [**Ngontennih**](https://github.com/dhabyap/ngontennih-remotion) | Renders 9:16 vertical animated shorts from code | Remotion, React, Three.js |
+| [**Gadget Warrior**](https://github.com/dhabyap/gadget-remotion) | Produces 3D openings, transparent MOV lower-thirds, shorts & thumbnails from templates | Remotion, TypeScript, Three.js |
+| [**Laravel Base Template**](https://github.com/dhabyap/laravel-base-template) | REST API starter with Sanctum auth, roles, rate limits & **9 Feature tests** | Laravel, Sanctum, PHPUnit |
 
 <div align="center">
 
@@ -102,33 +106,35 @@ Also the developer behind several independent products, and available for freela
 
 | | |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nestjs,py,fastapi" alt="PHP, Laravel, NestJS, Python, FastAPI" height="40" /> <br/> plus CodeIgniter, REST APIs, and JWT |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,astro,alpinejs,tailwind" alt="JavaScript, TypeScript, Vue, React, Next.js, Astro, Alpine.js, Tailwind CSS" height="40" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL, SQLite" height="40" /> |
-| **Deployment** | <img src="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,git" alt="Docker, GitHub Actions, Cloudflare, Git" height="40" /> <br/> plus VPS and cPanel |
-| **AI and automation** | OpenAI, Gemini, Groq, Ollama, Telegram Bot API, Playwright |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nestjs,py,fastapi" alt="PHP, Laravel, NestJS, Python, FastAPI" height="40" /> <br/> plus CodeIgniter, REST APIs, JWT, Sanctum, Idempotency & PHPUnit |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,astro,alpinejs,tailwind,threejs" alt="JavaScript, TypeScript, Vue, React, Next.js, Astro, Alpine.js, Tailwind CSS, Three.js" height="40" /> <br/> plus Remotion & Laravel Blade |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis" alt="MySQL, PostgreSQL, SQLite, Redis" height="40" /> |
+| **Deployment** | <img src="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,git,linux" alt="Docker, GitHub Actions, Cloudflare, Git, Linux" height="40" /> <br/> plus Ubuntu VPS & cPanel |
+| **AI & automation** | OpenAI, Gemini, Groq, Ollama, Telegram Bot API, Playwright, Cron Pipelines |
 
 ## 💼 Experience
 
-**Web Developer, Me Tech (PT Milenial Elite Teknologi)** · Jun 2022 – Present
+**Web Developer, Me Tech (PT Milenial Elite Teknologi)** · Jun 2022 – Present · Bandung
 
-- Build and maintain 6+ production apps with Laravel and CodeIgniter
-- Design REST APIs with JWT for web and mobile clients, including payment integrations
-- Optimize MySQL queries and manage VPS deployments
-- Worked with the team on [MySuzuki](https://abysoft.my.id/project/mysuzuki), a service booking system and admin panel for Suzuki dealers
+- Architect and maintain **6+ production apps** with Laravel & CodeIgniter serving **100K+ end users** and **100+ admin staff**
+- Integrate payment gateways (**Midtrans, Doku, QRIS**) with signature-verified webhooks & idempotent guards (**<1 min** auto-confirmation, zero duplicate orders)
+- Optimize MySQL schemas & reporting queries (`EXPLAIN`, composite indexing, eager loading, Redis cache) — **reducing query count by >80%**
+- Automate **GitHub Actions CI/CD** pipelines to Ubuntu VPS (PHPUnit → migrate → health check) — **<5 min zero-downtime deploys**, **~30% lower MTTR**
+- Built core modules for [MySuzuki](https://abysoft.my.id/project/mysuzuki) and mentored 2 junior developers on Laravel best practices
 
-**Freelance and independent projects** · 2024 – Present
+**Freelance & independent projects** · 2024 – Present
 
-- Release independent products, including Zaku, Linkr, and CoC Analyst
-- Build web apps, AI automation, and stock analysis tools
+- Shipped independent products including Zaku, Menu Digital, Cari Tau, Linkr, and CoC Analyst
+- Build web platforms, autonomous LLM pipelines (10+ daily cron jobs), and stock analysis tools
 
 ## 🎓 Education and certifications
 
-- **STMIK Bandung**: Bachelor of Informatics Engineering, 2021 – Present
+- **STMIK Bandung**: Bachelor of Informatics Engineering, 2021 – 2026 (GPA 3.21/4.00)
 - **Programmer Zaman Now**: [Software Architecture Patterns](https://www.programmerzamannow.com/certificates/PZN-course-software-architecture-patterns-21531-1797816109), December 2026
 - **Ruangguru Camp**: Backend Engineering with AI Integration, 2025
-- **BuildWithAngga**: Database & Laravel Development, 2025
+- **BuildWithAngga**: Database & Laravel Development / ERD Essentials, 2025
 - **Dicoding**: Basic Web Programming, 2024
+- **MSIB Batch 7**: Data Science (Python, Tableau) · **MSIB Batch 6**: Integrating AI in Backend Engineering (Golang, Hugging Face)
 
 ## 📈 GitHub activity
 
