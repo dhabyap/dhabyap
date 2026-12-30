@@ -13,13 +13,13 @@
 
 ## 👋 About
 
-Full-stack & backend developer building web apps that businesses use every day. Full-time at **Me Tech** since June 2022, specializing in **Laravel & CodeIgniter backends**, idempotent payment integrations (**Midtrans, Doku, QRIS**), **MySQL performance tuning**, and automated **CI/CD VPS deployment**.
+Full-stack & backend developer building web apps that businesses use every day. Full-time at **Me Tech** since June 2022, specializing in **Laravel & CodeIgniter backends**, payment integrations (**Midtrans, Doku, QRIS**), **MySQL performance tuning**, and **VPS deployment**.
 
 Also the developer behind several independent products—from AI finance trackers to programmatic video pipelines—and open to remote/hybrid opportunities as well as freelance projects.
 
-| **4+ years** | **6+ apps** | **100K+ users** | **>80% fewer** |
-|:---:|:---:|:---:|:---:|
-| full-time production dev | built & maintained live | served by those apps | queries on heavy reports |
+| **4+ years** | **6+ apps** | **100K+ users** |
+|:---:|:---:|:---:|
+| full-time production dev | built & maintained live | served by those apps |
 
 **Current work**
 
@@ -85,7 +85,6 @@ Also the developer behind several independent products—from AI finance tracker
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**FinShot Remittance API**](https://github.com/dhabyap/finshot) | Idempotent remittance transfer API with SHA-256 request hashing, integer FX math, daily limit reservation & replay-safe callbacks (**17/17 tests**) | Laravel 13, PHP 8.4, PHPUnit |
 | [**CURIO // DHABY**](https://github.com/dhabyap/curio-dhaby) | Neo-Brutalist 3D Three.js, parallax & motion lab | TypeScript, Three.js |
 | [**Saham AI**](https://github.com/dhabyap/saham-ai) | Analyzes Indonesian stocks with RSI/MACD/MA, rule-based fallback, multi-LLM evaluation & Telegram bot | Python, FastAPI, LLMs |
 | [**AlphaTracker**](https://github.com/dhabyap/AlphaTracker) | Real-time crypto token tracking dashboard with screenshot-to-token parsing | Python, FastAPI, Birdeye API |
@@ -109,7 +108,7 @@ Also the developer behind several independent products—from AI finance tracker
 | **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nestjs,py,fastapi" alt="PHP, Laravel, NestJS, Python, FastAPI" height="40" /> <br/> plus CodeIgniter, REST APIs, JWT, Sanctum, Idempotency & PHPUnit |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs,astro,alpinejs,tailwind,threejs" alt="JavaScript, TypeScript, Vue, React, Next.js, Astro, Alpine.js, Tailwind CSS, Three.js" height="40" /> <br/> plus Remotion & Laravel Blade |
 | **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis" alt="MySQL, PostgreSQL, SQLite, Redis" height="40" /> |
-| **Deployment** | <img src="https://skillicons.dev/icons?i=docker,githubactions,cloudflare,git,linux" alt="Docker, GitHub Actions, Cloudflare, Git, Linux" height="40" /> <br/> plus Ubuntu VPS & cPanel |
+| **Deployment** | <img src="https://skillicons.dev/icons?i=docker,cloudflare,git,linux" alt="Docker, Cloudflare, Git, Linux" height="40" /> <br/> plus Ubuntu VPS & cPanel |
 | **AI & automation** | OpenAI, Gemini, Groq, Ollama, Telegram Bot API, Playwright, Cron Pipelines |
 
 ## 💼 Experience
@@ -117,10 +116,9 @@ Also the developer behind several independent products—from AI finance tracker
 **Web Developer, Me Tech (PT Milenial Elite Teknologi)** · Jun 2022 – Present · Bandung
 
 - Architect and maintain **6+ production apps** with Laravel & CodeIgniter serving **100K+ end users** and **100+ admin staff**
-- Integrate payment gateways (**Midtrans, Doku, QRIS**) with signature-verified webhooks & idempotent guards (**<1 min** auto-confirmation, zero duplicate orders)
-- Optimize MySQL schemas & reporting queries (`EXPLAIN`, composite indexing, eager loading, Redis cache) — **reducing query count by >80%**
-- Automate **GitHub Actions CI/CD** pipelines to Ubuntu VPS (PHPUnit → migrate → health check) — **<5 min zero-downtime deploys**, **~30% lower MTTR**
-- Built core modules for [MySuzuki](https://abysoft.my.id/project/mysuzuki) and mentored 2 junior developers on Laravel best practices
+- Design REST APIs with JWT & Sanctum and integrate payment gateways (**Midtrans, Doku, QRIS**) with webhook callback verification
+- Optimize MySQL schemas & reporting queries (indexing, eager loading) and manage Ubuntu VPS deployments
+- Built core modules for [MySuzuki](https://abysoft.my.id/project/mysuzuki) and guided junior developers on Laravel best practices
 
 **Freelance & independent projects** · 2024 – Present
 
